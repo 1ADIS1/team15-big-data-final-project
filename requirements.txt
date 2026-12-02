@@ -30,7 +30,7 @@ py4j==0.10.9.5
 Pygments==2.14.0
 pylint==2.13.9
 pyproj==3.0.1
-pyspark==3.2.4
+pyspark==3.5.8
 python-dateutil==2.9.0.post0
 pytz==2024.1
 pyzmq==25.1.2
